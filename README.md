@@ -28,6 +28,7 @@ Open the student and tutor decks in the same browser and tick *Follow student* i
 - **`student.html`** (also `index.html`, `dist/deck.html`): Present and Browse modes, *Core only* filter, click-to-reveal cloze blanks (`Space` next blank, `Enter` all, `R` hide), click an option to see the answer, a collapsible Thai *Explanation* under each concept card (`L`), click-to-zoom figures, swipe on phones.
 - **`tutor.html`** (also `dist/notes.html`): the same cards with every answer and blank revealed, Thai bullets, the English recording script (5-video plan, 80% summaries, SAY lines), tutor notes beyond the slides, *Follow student*.
 - **`student.pdf`**: A4 handout. Each concept on one page with its blanks numbered and empty, then the quiz on that concept without answers. At the back: the answer key with Thai explanations, the blank answers, and each concept’s Thai key points and explanation.
+- **Reset progress** (student deck bar): revealed blanks, answers and your place are kept in the browser; this button clears them all.
 
 ## Building
 
